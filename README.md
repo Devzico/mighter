@@ -126,3 +126,16 @@ installed app when it is signed with the same key, so keep this file and back it
 build cannot install over the copy on the phone, and the app would have to be uninstalled first, with
 the saved progress. It is deliberately ignored by `.gitignore`, so it does not go up to GitHub with
 the rest. See [keys/README.md](keys/README.md).
+
+## License
+
+Copyright (c) 2026 Zico. All rights reserved.
+
+Mighter is released under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). See [LICENSE](LICENSE) for the full text.
+
+In plain terms:
+
+- **No commercial use.** You may not use this game, its code, or its art in anything commercial, including paid products, in-app advertising, or a service you charge for.
+- **No derivatives.** You may not modify, remix, transform, or build on this work, including making a modified version for commercial purposes.
+- **Share as is.** You may share the original, unmodified game with credit to Zico and a link back to this repository.
+- **No extra restrictions.** You may not apply legal terms that stop others from doing anything the license allows.

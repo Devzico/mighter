@@ -1,0 +1,10 @@
+# build output
+build/
+*.apk
+
+# the signing key: keep it out of the repository
+keys/*.keystore
+
+# noise
+*.log
+.DS_Store
